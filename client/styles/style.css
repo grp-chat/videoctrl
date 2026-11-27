@@ -33,7 +33,8 @@ body {
     /* width: 60%;
     border: 3px solid #73AD21;
     padding: 10px; */
-    padding-top: 7px;
+    /* padding-top: 7px; */
+    margin-top: -28px;
   }
 
   video {

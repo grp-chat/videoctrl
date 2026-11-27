@@ -36,7 +36,16 @@ button2.addEventListener("click", (e)=> {
   if (isAndroid) {
     openFullscreen(); 
     button1.style.height = "600px";
+
+    setTimeout(() => {
+      button1.style.border = "none";
+      button2.style.border = "none";
+    }, 5000);
+
   }
+
+  
+
 }, false);
 
 function toggleVideo() {
@@ -92,7 +101,13 @@ function openFullscreen() {
 
 setupVideo();
 
-if(isAndroid) {
+function isPhoneScreen() {
+  const w = Number(window.screen?.width);
+  return Boolean(w > 0 && w <= 500);
+}
+
+
+if(isPhoneScreen()) {
     
     const img = document.getElementsByClassName("imgcenter");
     img[0].style.display = "none";
